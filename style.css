@@ -1,0 +1,39 @@
+.box{
+    width: 300px;
+    height: 200px;
+    background-color: cornflowerblue;
+    color: white;
+    text-align: center;
+    font-size: 3em;
+    /* transition-property: all;
+    transition-duration: 4s;
+    transition-timing-function: ease;
+    transition-delay: 3s; */
+    transition: all 1s ease-in;
+}
+
+
+.box:hover{
+    /* width: 500px;
+    border-radius: 40px;
+    background-color: yellow; */
+
+    /* scala */
+
+    transform: scale(0.5, 1.4);
+    /* transform: scalex(0.5); */
+
+
+
+    /* rotate */
+    transform: rotate(180deg);
+
+
+    /* translate */
+    transform:translatey(300px);
+
+    /* skey oo leh x and y */
+
+    transform: skew(30deg);
+
+}
